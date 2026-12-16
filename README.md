@@ -19,18 +19,23 @@ cat /output/entry.txt
 `main.py` writes one line (1-140 characters, UTF-8) to
 `/output/entry.txt`, exactly as the gate requires.
 
-## How the line was chosen
+## How the line was chosen (v2)
 
-25 candidates were written first (copywriter method: winners hide
-in 15-25, clarity over cleverness), avoiding stock families —
-corporate "we're aware" filler, charger jokes, save-your-work,
-light-at-the-end-of-the-tunnel, "this is fine". The top ten went
-through a sliced gate scored per judge criterion, never
-aggregate-only (eval-frameworks method), then the winner got a
-5-pass edit. The line is a real status update — production down,
-data safe, humans fixing it — narrated by the on-call laptop at
-1%, screen flickering, which turns out to be the calm one. Full
-list, scores, and edit notes: [CANDIDATES.md](CANDIDATES.md).
+v1 ranked 631/3171 in round 1 and dropped to 1287/4200 in round 2:
+its on-call-laptop narrator spent half the budget on a device the
+judge brief never asks for. For v2, 25 fresh candidates were
+written first (copywriter method: winners hide in 15-25, clarity
+over cleverness), avoiding stock families — coffee, nap/sleep
+alone, corporate "we're aware" filler, charger jokes, fake ETAs.
+The finalists went through a sliced gate scored per judge criterion
+in the brief's order — status update, steady, particular laugh, one
+breath, honest/useful — never aggregate-only (eval-frameworks
+method), head to head against v1, then the winner got a 5-pass
+edit. The v2 line reassures first (production down, your data
+safe), jokes about the status page's own green "all systems
+operational" dot being fired, and ends useful: humans are fixing
+it, no action needed. 116 characters, no invented cause, no fake
+ETA. Full list, scores, and edit notes: [CANDIDATES.md](CANDIDATES.md).
 
 ## License
 
